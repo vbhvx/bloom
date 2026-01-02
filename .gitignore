@@ -1,0 +1,150 @@
+# Node dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables
+.env*.local
+.env
+
+# Testing
+coverage/
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS metadata
+.DS_Store
+*.pem
+
+# Prisma
+/prisma/*.db
+/prisma/*.db-journal
+
+.vercel
+.env*
+
+# taste-skill workspace
+.taste-skill/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Design asset kit: only the files the pages load are tracked; the rest stays local.
+/public/assets/**
+!/public/assets/**/
+!/public/assets/backgrounds/backgrounds.css
+!/public/assets/backgrounds/backgrounds.js
+!/public/assets/icons/icon.css
+!/public/assets/layout/layout.css
+!/public/assets/moments/lib.js
+!/public/assets/moments/liquid-type/moment.js
+!/public/assets/moments/moments.js
+!/public/assets/moments/word-highlight/moment.css
+!/public/assets/moments/word-highlight/moment.js
+!/public/assets/motion/motion.css
+!/public/assets/motion/motion.js
+!/public/assets/pages.css
+!/public/assets/system.css
+!/public/assets/system.js
+!/public/assets/ui/base.css
+!/public/assets/ui/cards.css
+!/public/assets/ui/checklist/fragment.css
+!/public/assets/ui/checklist/fragment.js
+!/public/assets/ui/doc/fragment.css
+!/public/assets/ui/notify/fragment.css
+!/public/assets/ui/notify/fragment.js
+!/public/assets/ui/search/fragment.css
+!/public/assets/ui/search/fragment.js
+!/public/assets/ui/toggles/fragment.css
+!/public/assets/ui/toggles/fragment.js
+!/public/assets/ui/ui.js
+!/public/assets/ui/window/fragment.css
+!/public/assets/ui/window/fragment.js
+
+# Additional ignore rules (env, media, OS, caches, build)
+# Operating System
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Environment & secrets
+.env.*
+.env.local
+.env.*.local
+!.env.example
+*.key
+*.p12
+*.pfx
+
+# Images & media
+imgs/
+images/
+img/
+shots/
+screenshots/
+media/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.bmp
+*.tiff
+*.avif
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+
+# Dependencies
+.pnp.*
+
+# Build & runtime outputs
+.turbo/
+.vercel/
+.cache/
+.vitest/
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local databases, caches, tool workspaces & logs
+.pgdata/
+.clerk/
+.tmp/
+tmp/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+pnpm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
